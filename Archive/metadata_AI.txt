@@ -1,0 +1,73 @@
+ExifTool Version Number         : 12.76
+File Name                       : gemini_generated.webp
+Directory                       : .
+File Size                       : 318 kB
+File Modification Date/Time     : 2026:11:27 18:08:42+00:00
+File Access Date/Time           : 2026:11:27 18:12:05+00:00
+File Inode Change Date/Time     : 2026:11:27 18:12:12+00:00
+File Permissions                : -rw-r--r--
+File Type                       : Extended WEBP
+File Type Extension             : webp
+MIME Type                       : image/webp
+WebP Flags                      : EXIF
+Image Width                     : 1376
+Image Height                    : 768
+VP8 Version                     : 0 (bicubic reconstruction, normal loop)
+Horizontal Scale                : 0
+Vertical Scale                  : 0
+Exif Byte Order                 : Little-endian (Intel, II)
+Orientation                     : Horizontal (normal)
+Software                        : Picasa
+Y Cb Cr Sub Sampling            : YCbCr4:2:0 (2 2)
+Exif Version                    : 0220
+Exif Image Width                : 1376
+Exif Image Height               : 768
+Image Unique ID                 : 48e0f23c56b5f27b0000000000000000
+Compression                     : JPEG (old-style)
+X Resolution                    : 72
+Y Resolution                    : 72
+Resolution Unit                 : inches
+Thumbnail Offset                : 287226
+Thumbnail Length                : 7654
+JUMD Type                       : (c2pa)-0011-0010-800000aa00389b71
+JUMD Label                      : c2pa
+Item 0                          : (Binary data 1578 bytes, use -b option to extract)
+Item 1R Vals Ocsp Vals          : (Binary data 1011 bytes, use -b option to extract), (Binary data 0 bytes, use -b option to extract)
+Item 1 Pad                      : (Binary data 2110 bytes, use -b option to extract)
+Item 1 Pad 2                    : (Binary data 2 bytes, use -b option to extract)
+Item 2                          : null
+Item 3                          : (Binary data 64 bytes, use -b option to extract)
+Instance ID                     : 30dcada0-0c03-37ef-6a31-4d5ae858f717
+Claim Generator Info Name       : Google C2PA Core Generator Library
+Claim Generator Info Version    : 1030375795:1030375795
+Created Assertions Url          : self#jumbf=c2pa.assertions/c2pa.actions.v2, self#jumbf=c2pa.assertions/c2pa.hash.data
+Created Assertions Hash         : (Binary data 32 bytes, use -b option to extract), (Binary data 32 bytes, use -b option to extract)
+Signature                       : self#jumbf=c2pa.signature
+Alg                             : sha256
+C2PA Hash Data Salt             : d8ae1009087735ec86b7218c8203ed60
+Exclusions Start                : 20
+Exclusions Length               : 5911
+Hash                            : (Binary data 32 bytes, use -b option to extract)
+Pad                             : (Binary data 14 bytes, use -b option to extract)
+C2PA Actions V2 Salt            : 3f9c6cf7d8f0601f70023cb6a31ac6ea
+Actions Action                  : c2pa.created
+Actions Description             : Created by Google Generative AI.
+Actions Digital Source Type     : http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia
+Item 1 Sig Tst 2 Tst Tokens Val : (Binary data 2014 bytes, use -b option to extract)
+Actions Parameters Ingredients Url: self#jumbf=c2pa.assertions/c2pa.ingredient.v3
+Actions Parameters Ingredients Hash: (Binary data 32 bytes, use -b option to extract)
+C2PA Ingredient V3 Salt         : 1d4fb48dd2e69fbf4929c7031b23bdb6
+Format                          : image/jpeg
+Relationship                    : parentOf
+Validation Results Active Manifest Success Code: signingCredential.trusted, claimSignature.insideValidity, claimSignature.validated, assertion.hashedURI.match, assertion.hashedURI.match, assertion.dataHash.match
+Validation Results Active Manifest Success Url: self#jumbf=/c2pa/urn:c2pa:be4b99e0-8f31-958d-0a65-46c4d3f34814/c2pa.signature, self#jumbf=/c2pa/urn:c2pa:be4b99e0-8f31-958d-0a65-46c4d3f34814/c2pa.signature, self#jumbf=/c2pa/urn:c2pa:be4b99e0-8f31-958d-0a65-46c4d3f34814/c2pa.signature, self#jumbf=/c2pa/urn:c2pa:be4b99e0-8f31-958d-0a65-46c4d3f34814/c2pa.assertions/c2pa.actions.v2, self#jumbf=/c2pa/urn:c2pa:be4b99e0-8f31-958d-0a65-46c4d3f34814/c2pa.assertions/c2pa.hash.data, self#jumbf=/c2pa/urn:c2pa:be4b99e0-8f31-958d-0a65-46c4d3f34814/c2pa.assertions/c2pa.hash.data
+Validation Results Active Manifest Informational Code: signingCredential.ocsp.skipped
+Validation Results Active Manifest Informational Url: self#jumbf=/c2pa/urn:c2pa:be4b99e0-8f31-958d-0a65-46c4d3f34814/c2pa.signature
+Active Manifest Url             : self#jumbf=/c2pa/urn:c2pa:be4b99e0-8f31-958d-0a65-46c4d3f34814
+Active Manifest Hash            : (Binary data 32 bytes, use -b option to extract)
+Claim Signature Url             : self#jumbf=/c2pa/urn:c2pa:be4b99e0-8f31-958d-0a65-46c4d3f34814/c2pa.signature
+Claim Signature Hash            : (Binary data 32 bytes, use -b option to extract)
+Validation Results Ingredient Deltas Ingredient Assertion URI: self#jumbf=/c2pa/urn:c2pa:111c8a3d-0e1b-ad71-70b2-44df5d7a822f/c2pa.assertions/c2pa.ingredient.v3
+Image Size                      : 1376x768
+Megapixels                      : 1.1
+Thumbnail Image                 : (Binary data 7654 bytes, use -b option to extract)

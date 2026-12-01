@@ -1,0 +1,170 @@
+ExifTool Version Number         : 12.76
+File Name                       : IMG_3215.jpeg
+Directory                       : .
+File Size                       : 3.6 MB
+File Modification Date/Time     : 2026:11:27 18:48:53+00:00
+File Access Date/Time           : 2026:11:27 18:50:57+00:00
+File Inode Change Date/Time     : 2026:11:27 18:50:57+00:00
+File Permissions                : -rw-r--r--
+File Type                       : JPEG
+File Type Extension             : jpg
+MIME Type                       : image/jpeg
+JFIF Version                    : 1.01
+Exif Byte Order                 : Big-endian (Motorola, MM)
+Make                            : Apple
+Camera Model Name               : iPhone 17
+Orientation                     : Rotate 90 CW
+X Resolution                    : 72
+Y Resolution                    : 72
+Resolution Unit                 : inches
+Software                        : 26.5.2
+Modify Date                     : 2026:11:19 16:19:21
+Host Computer                   : iPhone 17
+Y Cb Cr Positioning             : Centered
+Exposure Time                   : 1/120
+F Number                        : 1.6
+Exposure Program                : Program AE
+ISO                             : 80
+Exif Version                    : 0232
+Date/Time Original              : 2026:11:19 16:19:21
+Create Date                     : 2026:11:19 16:19:21
+Offset Time                     : -05:00
+Offset Time Original            : -05:00
+Offset Time Digitized           : -05:00
+Components Configuration        : Y, Cb, Cr, -
+Shutter Speed Value             : 1/120
+Aperture Value                  : 1.6
+Brightness Value                : 4.376058963
+Exposure Compensation           : 0
+Metering Mode                   : Spot
+Flash                           : Off, Did not fire
+Focal Length                    : 6.0 mm
+Subject Area                    : 2414 3011 1865 1876
+Maker Note Version              : 16
+Run Time Flags                  : Valid
+Run Time Value                  : 465074416165708
+Run Time Scale                  : 1000000000
+Run Time Epoch                  : 0
+AE Stable                       : Yes
+AE Target                       : 184
+AE Average                      : 193
+AF Stable                       : Yes
+Acceleration Vector             : -0.004960876888 -1.0018183 0.03004617246
+Focus Distance Range            : 1.16 - 1.28 m
+Image Capture Type              : Unknown (12)
+Live Photo Video Index          : 8595224612
+Luminance Noise Amplitude       : 0.007215979974
+HDR Headroom                    : 1.00999999
+Signal To Noise Ratio           : 45.62406542
+Photo Identifier                : C8890286-DC1B-4430-A892-26F376F3679B
+Focus Position                  : 52
+HDR Gain                        : 0.008872657081
+Front Facing Camera             : No
+Sub Sec Time Original           : 280
+Sub Sec Time Digitized          : 280
+Flashpix Version                : 0100
+Color Space                     : Uncalibrated
+Exif Image Width                : 5712
+Exif Image Height               : 4284
+Sensing Method                  : One-chip color area
+Scene Type                      : Directly photographed
+Exposure Mode                   : Auto
+White Balance                   : Auto
+Digital Zoom Ratio              : 1.751430908
+Focal Length In 35mm Format     : 45 mm
+Scene Capture Type              : Standard
+Lens Info                       : 5.960000038mm f/1.6
+Lens Make                       : Apple
+Lens Model                      : iPhone 17 back dual wide camera 5.96mm f/1.6
+Composite Image                 : General Composite Image
+GPS Latitude Ref                : North
+GPS Longitude Ref               : West
+GPS Altitude Ref                : Above Sea Level
+GPS Time Stamp                  : 21:19:20
+GPS Speed Ref                   : km/h
+GPS Speed                       : 0
+GPS Img Direction Ref           : True North
+GPS Img Direction               : 339.7290347
+GPS Dest Bearing Ref            : True North
+GPS Dest Bearing                : 339.7290347
+GPS Date Stamp                  : 2026:11:19
+GPS Horizontal Positioning Error: 23.33382331 m
+Compression                     : JPEG (old-style)
+Thumbnail Offset                : 3228
+Thumbnail Length                : 6000
+XMP Toolkit                     : XMP Core 6.0.0
+Creator Tool                    : 26.5.2
+Date Created                    : 2026:11:19 16:19:21
+Region Type                     : Focus
+Region Area Y                   : 0.79208013082583817
+Region Area W                   : 0.20729368485591659
+Region Area X                   : 0.49143838136112805
+Region Area H                   : 0.27672608340147198
+Region Area Unit                : normalized
+Region Extensions               : 
+Region Applied To Dimensions H  : 4284
+Region Applied To Dimensions W  : 5712
+Region Applied To Dimensions Unit: pixel
+MPF Version                     : 0100
+Number Of Images                : 2
+MP Image Flags                  : (none)
+MP Image Format                 : JPEG
+MP Image Type                   : Undefined
+MP Image Length                 : 741601
+MP Image Start                  : 2844213
+Dependent Image 1 Entry Number  : 0
+Dependent Image 2 Entry Number  : 0
+Profile CMM Type                : Apple Computer Inc.
+Profile Version                 : 4.0.0
+Profile Class                   : Display Device Profile
+Color Space Data                : RGB
+Profile Connection Space        : XYZ
+Profile Date Time               : 2022:01:01 00:00:00
+Profile File Signature          : acsp
+Primary Platform                : Apple Computer Inc.
+CMM Flags                       : Not Embedded, Independent
+Device Manufacturer             : Apple Computer Inc.
+Device Model                    : 
+Device Attributes               : Reflective, Glossy, Positive, Color
+Rendering Intent                : Perceptual
+Connection Space Illuminant     : 0.9642 1 0.82491
+Profile Creator                 : Apple Computer Inc.
+Profile ID                      : 0
+Profile Description             : Display P3
+Profile Copyright               : Copyright Apple Inc., 2022
+Media White Point               : 0.96419 1 0.82489
+Red Matrix Column               : 0.51512 0.2412 -0.00105
+Green Matrix Column             : 0.29198 0.69225 0.04189
+Blue Matrix Column              : 0.1571 0.06657 0.78407
+Red Tone Reproduction Curve     : (Binary data 32 bytes, use -b option to extract)
+Chromatic Adaptation            : 1.04788 0.02292 -0.0502 0.02959 0.99048 -0.01706 -0.00923 0.01508 0.75168
+Blue Tone Reproduction Curve    : (Binary data 32 bytes, use -b option to extract)
+Green Tone Reproduction Curve   : (Binary data 32 bytes, use -b option to extract)
+Image Width                     : 5712
+Image Height                    : 4284
+Encoding Process                : Baseline DCT, Huffman coding
+Bits Per Sample                 : 8
+Color Components                : 3
+Y Cb Cr Sub Sampling            : YCbCr4:2:0 (2 2)
+Run Time Since Power Up         : 5 days 9:11:14
+Aperture                        : 1.6
+Image Size                      : 5712x4284
+Megapixels                      : 24.5
+Scale Factor To 35 mm Equivalent: 7.6
+Shutter Speed                   : 1/120
+Create Date                     : 2026:11:19 16:19:21.280-05:00
+Date/Time Original              : 2026:11:19 16:19:21.280-05:00
+Modify Date                     : 2026:11:19 16:19:21-05:00
+Thumbnail Image                 : (Binary data 6000 bytes, use -b option to extract)
+GPS Altitude                    : 12.1 m Above Sea Level
+GPS Date/Time                   : 2026:11:19 21:19:20Z
+GPS Latitude                    : 42 deg 22' 2.97" N
+GPS Longitude                   : 71 deg 0' 55.12" W
+MP Image 2                      : (Binary data 741601 bytes, use -b option to extract)
+Circle Of Confusion             : 0.004 mm
+Field Of View                   : 43.6 deg
+Focal Length                    : 6.0 mm (35 mm equivalent: 45.0 mm)
+GPS Position                    : 42 deg 22' 2.97" N, 71 deg 0' 55.12" W
+Hyperfocal Distance             : 5.58 m
+Light Value                     : 8.6
+Lens ID                         : iPhone 17 back dual wide camera 5.96mm f/1.6

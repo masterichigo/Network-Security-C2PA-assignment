@@ -1,0 +1,53 @@
+ExifTool Version Number         : 12.76
+File Name                       : Wimbledon 2026.jpg
+Directory                       : .
+File Size                       : 3.3 MB
+File Modification Date/Time     : 2026:11:27 17:23:15+00:00
+File Access Date/Time           : 2026:11:27 17:52:19+00:00
+File Inode Change Date/Time     : 2026:11:27 17:50:37+00:00
+File Permissions                : -rw-r--r--
+File Type                       : JPEG
+File Type Extension             : jpg
+MIME Type                       : image/jpeg
+JFIF Version                    : 1.01
+Resolution Unit                 : None
+X Resolution                    : 1
+Y Resolution                    : 1
+Exif Byte Order                 : Little-endian (Intel, II)
+Software                        : Picasa
+Exif Version                    : 0220
+Date/Time Original              : 2026:06:30 18:56:56
+Profile CMM Type                : 
+Profile Version                 : 4.4.0
+Profile Class                   : Display Device Profile
+Color Space Data                : RGB
+Profile Connection Space        : XYZ
+Profile Date Time               : 2026:10:27 18:03:00
+Profile File Signature          : acsp
+Primary Platform                : Unknown ()
+CMM Flags                       : Not Embedded, Independent
+Device Manufacturer             : Google
+Device Model                    : 
+Device Attributes               : Reflective, Glossy, Positive, Color
+Rendering Intent                : Perceptual
+Connection Space Illuminant     : 0.9642 1 0.82491
+Profile Creator                 : Google
+Profile ID                      : d9a4cc5af77f8e278dc132b15a6a0f5b
+Profile Description             : Display P3
+Profile Copyright               : Copyright (c) 2023 Google Inc.
+Media White Point               : 0.9642 1 0.82491
+Red Matrix Column               : 0.51512 0.2412 -0.00105
+Green Matrix Column             : 0.29198 0.69225 0.04189
+Blue Matrix Column              : 0.1571 0.06657 0.78407
+Chromatic Adaptation            : 1.04788 0.02292 -0.05022 0.02959 0.99048 -0.01707 -0.00925 0.01508 0.75168
+Red Tone Reproduction Curve     : (Binary data 32 bytes, use -b option to extract)
+Green Tone Reproduction Curve   : (Binary data 32 bytes, use -b option to extract)
+Blue Tone Reproduction Curve    : (Binary data 32 bytes, use -b option to extract)
+Image Width                     : 5712
+Image Height                    : 4284
+Encoding Process                : Baseline DCT, Huffman coding
+Bits Per Sample                 : 8
+Color Components                : 3
+Y Cb Cr Sub Sampling            : YCbCr4:4:4 (1 1)
+Image Size                      : 5712x4284
+Megapixels                      : 24.5
